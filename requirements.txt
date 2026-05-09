@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+matplotlib
+yfinance
+torch
+torchvision
+torchaudio
+transformers
+pandas-ta
+sqlalchemy
+psycopg2-binary
+python-dotenv
+websockets
